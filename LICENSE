@@ -3,9 +3,9 @@ Copyright (c) 2026 Hideaki Takata
 
 1. 古典の文（Classical texts）
 
-『太平惠民和劑局方』の本文，および付録の『增廣和劑局方藥性總論』，
-朱震亨『局方發揮』の古典の文は，パブリックドメインである。
-電子テキストの多くは中醫笈成（jicheng.tw，CC0）による。
+『太平惠民和劑局方』の本文、および付録の『增廣和劑局方藥性總論』、
+朱震亨『局方發揮』の古典の文は、パブリックドメインである。
+電子テキストの多くは中醫笈成（jicheng.tw、CC0）による。
 
 The classical texts (the Taiping huimin heji ju fang, and the appended
 Zengguang heji jufang yaoxing zonglun and Jufang fahui by Zhu Zhenheng) are
@@ -14,8 +14,8 @@ in the public domain. Most of the electronic texts come from Zhongyi Jicheng
 
 2. このプロジェクトで新しく書いたもの（New material）
 
-校異・校訂の説明，日本語訳・英訳，解説，YAML の情報など，
-このプロジェクトで（LLM〔Claude〕を使って）新しく作成したものは，
+校異・校訂の説明、日本語訳・英訳、解説、YAML の情報など、
+このプロジェクトで（LLM〔Claude〕を使って）新しく作成したものは、
 クリエイティブ・コモンズ 表示-継承 4.0 国際 ライセンス（CC BY-SA 4.0）で提供する。
 
 Textual notes, Japanese and English translations, explanatory notes,
@@ -26,18 +26,18 @@ International License (CC BY-SA 4.0).
   https://creativecommons.org/licenses/by-sa/4.0/
   https://creativecommons.org/licenses/by-sa/4.0/legalcode （法的な条文 / legal code）
 
-利用するときは，出典として次を示すこと。
+利用するときは、出典として次を示すこと。
 When using this material, please give attribution as follows:
 
   太平恵民和剤局方 原文・注・現代語訳（Hideaki Takata） https://github.com/medicalcloud/wazaikyokuho
 
-改変したものを配布するときは，同じ CC BY-SA 4.0（またはその互換ライセンス）で提供すること。
+改変したものを配布するときは、同じ CC BY-SA 4.0（またはその互換ライセンス）で提供すること。
 If you remix, transform, or build upon the material, you must distribute
 your contributions under the same license (CC BY-SA 4.0) or a compatible one.
 
 3. 免責（Disclaimer）
 
-訳と解説は LLM によって作成したものであり，誤りがありうる。
+訳と解説は LLM によって作成したものであり、誤りがありうる。
 医療上の判断の根拠にはしないこと。本資料は無保証で提供する。
 
 The translations and notes were produced with an LLM and may contain
