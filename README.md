@@ -1,8 +1,8 @@
 # 太平恵民和剤局方 原文・注・現代語訳
 
-『太平惠民和劑局方』（宋の和剤局の処方集。進表、卷之一〜卷之十、指南總論 卷上・中・下）の原文を、方ごと・論ごとの小さな単位に分け、資料間の異同（校異）・校訂、現代語訳（日本語・英語）と解説と組み合わせたもの。付録に『增廣和劑局方藥性總論』と朱震亨『局方發揮』の原文を収める。人が読むためだけでなく、LLM が読みやすいことを目指して、1単位を1ファイルにし、ファイルの頭に機械で読める情報（YAML）を付けている。
+『太平惠民和劑局方』（宋の和剤局の処方集。進表、卷之一〜卷之十、指南總論 卷上・中・下）の原文を、方ごと・論ごとの小さな単位に分け、資料間の異同（校異）・校訂、現代語訳（日本語・英語）と解説と組み合わせたもの。付録に『增廣和劑局方藥性總論』と朱震亨『局方發揮』の原文と日本語訳を収める。人が読むためだけでなく、LLM が読みやすいことを目指して、1単位を1ファイルにし、ファイルの頭に機械で読める情報（YAML）を付けている。
 
-**現在の状況**：原文（全1431単位）・校異・校訂と、進表・全方・指南總論の日本語訳・英訳、局方發揮の日本語訳ができている（2026-10-30）。姉妹編に[傷寒論](https://github.com/medicalcloud/shokanron)・[金匱要略](https://github.com/medicalcloud/kinkiyoryaku)・[黄帝内経](https://github.com/medicalcloud/koteidaikei)・[神農本草経](https://github.com/medicalcloud/shinnohonzokyo)・[難経](https://github.com/medicalcloud/nangyo)・[薬徴](https://github.com/medicalcloud/yakucho)、[山海経](https://github.com/medicalcloud/sengaikyo)・[二十四史の医療の記事](https://github.com/medicalcloud/24shi)がある。
+**現在の状況**：原文（全1431単位）・校異・校訂と、進表・全方・指南總論の日本語訳・英訳、局方發揮・藥性總論の日本語訳ができている（藥性總論は2026-11-28）。日本語訳は、原文から訳し直した独立の訳と突き合わせる再検討を全単位で2回行い、見つかった誤り・わかりにくい言い回しを直した（2026-11-29）。姉妹編に[傷寒論](https://github.com/medicalcloud/shokanron)・[金匱要略](https://github.com/medicalcloud/kinkiyoryaku)・[黄帝内経](https://github.com/medicalcloud/koteidaikei)・[神農本草経](https://github.com/medicalcloud/shinnohonzokyo)・[難経](https://github.com/medicalcloud/nangyo)・[薬徴](https://github.com/medicalcloud/yakucho)、[山海経](https://github.com/medicalcloud/sengaikyo)・[二十四史の医療の記事](https://github.com/medicalcloud/24shi)がある。
 
 ## 構成
 
@@ -58,7 +58,8 @@ NN_篇/
 
 ### 訂正（校訂）
 
-- 本文を改めたのは22か所。主に四庫全書本と行政院本の字と比べて、一番それらしい字を採った（多くは両本がともに同じ字に作るところ）。改めたところには【校訂】として、元の字句・各資料の字・改めた理由を記した。
+- 本文を改めたのは、本文（進表・卷之一〜十・指南總論）で23か所。主に四庫全書本と行政院本の字と比べて、一番それらしい字を採った（多くは両本がともに同じ字に作るところ）。改めたところには【校訂】として、元の字句・各資料の字・改めた理由を記した。指南總論卷上007 の「斗水」（底本は「闘水」）は、簡体字の「斗」から戻すときの誤りと見て、四庫全書本と『重修政和経史証類備用本草』の字によって改めた。
+- 付録の藥性總論では17か所を改めた。簡体字では区別できない字（谷/穀・悪/噁・衝/沖・乾/干・発/髪・麺/面）を底本が取り違えたと見たもので、『重修政和経史証類備用本草』（四部叢刊本、Kanripo KR3e0029）の同じ句の字などによった。
 - 資料がみな同じで誤りとも決めきれないもの（柴石英 など）は改めず、訳の解説で触れた。
 
 ### 照合した資料
@@ -66,12 +67,12 @@ NN_篇/
 - **四庫全書文淵閣本**：Kanripo（KR3e0033）の電子テキスト。
 - **行政院中醫藥委員會の文本 CM064**：中醫笈成「太平惠民和劑局方_1」。卷之一〜十だけ。
 - **Wikisource**（中文維基文庫）「太平惠民和劑局方」、**殆知閣**「太平惠民和剂局方」：同じ電子テキストの系統らしい。
-- 付録の2書（藥性總論・局方發揮）は殆知閣本と照合した。
-- **校異**：資料と底本の字句の違い（3393件）。「X は「…」に作る」「…の間に、X は「…」がある」の形。字体・異体字・繁簡の違い、通用字・古今字（剉/銼・卒/猝・差/瘥 など）、版による決まった書き方の違い（「上為細末」と「右為細末」、丸と圓）、簡体字では区別できない字、句読点、他の資料の欠落、資料自体の変換の誤りは記していない。四庫全書本は方の中の薬の並びが違うことがあり、並びの違いによる対応のずれが一部残っている可能性がある。位置が合わず照合しなかった区間がある。
+- 付録の2書（藥性總論・局方發揮）は殆知閣本と照合した。藥性總論は、本文の多くが『証類本草』の引用なので、『重修政和経史証類備用本草』とも句ごとに比べ、字を改めるときの参考にした（違いを校異には記していない）。
+- **校異**：資料と底本の字句の違い（3392件）。「X は「…」に作る」「…の間に、X は「…」がある」の形。字体・異体字・繁簡の違い、通用字・古今字（剉/銼・卒/猝・差/瘥 など）、版による決まった書き方の違い（「上為細末」と「右為細末」、丸と圓）、簡体字では区別できない字、句読点、他の資料の欠落、資料自体の変換の誤りは記していない。四庫全書本は方の中の薬の並びが違うことがあり、並びの違いによる対応のずれが一部残っている可能性がある。位置が合わず照合しなかった区間がある。
 
 ## 訳の範囲と書き方
 
-- 日本語訳・英訳と解説は、進表、卷之一〜十のすべての方、指南總論のすべての論に付ける。付録の局方發揮は、日本語訳と解説だけを付けた（英訳なし）。付録の藥性總論は原文だけ（後で訳を足せる形にしてある）。
+- 日本語訳・英訳と解説は、進表、卷之一〜十のすべての方、指南總論のすべての論に付ける。付録の局方發揮は、日本語訳と解説だけを付けた（英訳なし）。付録の藥性總論は、日本語訳だけを付けた（英訳・解説なし）。
 - 日本語訳は書き下しではなく現代語訳。〔〕は訳者が補った語。解説は要旨と、必要に応じて底本の問題点・他の卷の方との関係（「卷之五041」の形）を記す。後から加わった層の方は、解説の初めに〔紹興続添方〕などと記す。
 - 英訳では方名・薬名をピンイン（必要に応じて英語の説明）で示した。
 
@@ -85,4 +86,4 @@ NN_篇/
 
 ## English summary
 
-This repository presents the *Taiping huimin heji ju fang* (Formulary of the Pharmacy Service for Benefiting the People in the Taiping Era), the Song-dynasty official formulary, split into one file per formula or discussion with YAML metadata. Each file contains the punctuated original text and textual variants and emendations collated against the Siku quanshu edition and three other electronic editions. Japanese and English translations with explanatory notes are provided for the memorial to the throne, all formulas in juan 1–10, and the *Zhinan zonglun* (General Guide). The *Zengguang heji jufang yaoxing zonglun* and Zhu Zhenheng's *Jufang fahui* are included in the original only. The base text is the edition on Zhongyi Jicheng (jicheng.tw, CC0). Classical texts are in the public domain; new material is CC BY-SA 4.0. Translations were produced with an LLM and may contain errors; not for clinical use.
+This repository presents the *Taiping huimin heji ju fang* (Formulary of the Pharmacy Service for Benefiting the People in the Taiping Era), the Song-dynasty official formulary, split into one file per formula or discussion with YAML metadata. Each file contains the punctuated original text and textual variants and emendations collated against the Siku quanshu edition and three other electronic editions. Japanese and English translations with explanatory notes are provided for the memorial to the throne, all formulas in juan 1–10, and the *Zhinan zonglun* (General Guide). The appendices, the *Zengguang heji jufang yaoxing zonglun* and Zhu Zhenheng's *Jufang fahui*, have Japanese translations only (the *Jufang fahui* also with notes). The base text is the edition on Zhongyi Jicheng (jicheng.tw, CC0). Classical texts are in the public domain; new material is CC BY-SA 4.0. Translations were produced with an LLM and may contain errors; not for clinical use.
